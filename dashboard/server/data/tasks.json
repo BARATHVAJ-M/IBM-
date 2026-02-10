@@ -1,0 +1,62 @@
+[
+    {
+        "title": "Design Homepage Mockups",
+        "description": "Create 3 variations of the home page hero section.",
+        "status": "done",
+        "priority": "high",
+        "daysDueFromNow": 5,
+        "loggedHours": 8,
+        "assignedTo": "member2@example.com",
+        "project": "Website Redesign"
+    },
+    {
+        "title": "Implement Auth Logic",
+        "description": "Setup JWT and Login endpoints.",
+        "status": "in_progress",
+        "priority": "high",
+        "daysDueFromNow": 10,
+        "loggedHours": 12,
+        "assignedTo": "member1@example.com",
+        "project": "Website Redesign"
+    },
+    {
+        "title": "Setup React Native Repo",
+        "description": "Initialize project with TypeScript and Expo.",
+        "status": "done",
+        "priority": "medium",
+        "daysDueFromNow": 2,
+        "loggedHours": 4,
+        "assignedTo": "member3@example.com",
+        "project": "Mobile App Launch"
+    },
+    {
+        "title": "QA Testing Phase 1",
+        "description": "Run manual tests on the login flow.",
+        "status": "todo",
+        "priority": "medium",
+        "daysDueFromNow": 15,
+        "loggedHours": 0,
+        "assignedTo": "member4@example.com",
+        "project": "Mobile App Launch"
+    },
+    {
+        "title": "Database Schema Design",
+        "description": "Draft the initial schema for the audit logs.",
+        "status": "todo",
+        "priority": "low",
+        "daysDueFromNow": 40,
+        "loggedHours": 2,
+        "assignedTo": "member5@example.com",
+        "project": "Internal Audit System"
+    },
+    {
+        "title": "Optimize Resolvers",
+        "description": "Fix N+1 query issues in Users resolver.",
+        "status": "done",
+        "priority": "high",
+        "daysDueFromNow": -2,
+        "loggedHours": 16,
+        "assignedTo": "member2@example.com",
+        "project": "API Migration"
+    }
+]

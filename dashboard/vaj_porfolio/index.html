@@ -1,0 +1,784 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Portfolio of Barathvaj M - Information Technology Student at Jeppiaar Engineering College">
+    <meta name="keywords" content="Barathvaj, Portfolio, IT Student, Web Developer, Python, Java">
+    <meta name="author" content="Barathvaj M">
+    <title>Barathvaj M | Portfolio</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Playfair+Display:wght@700&display=swap"
+        rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <!-- AOS Animation Library -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <!-- Animated Background -->
+    <div class="bg-animation">
+        <div class="stars"></div>
+        <div class="stars2"></div>
+        <div class="stars3"></div>
+    </div>
+
+    <!-- Floating Particles -->
+    <div class="particles" id="particles"></div>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#home" class="nav-logo">
+                <span class="logo-text">BM</span>
+            </a>
+            <div class="nav-menu" id="nav-menu">
+                <a href="#home" class="nav-link active">Home</a>
+                <a href="#about" class="nav-link">About</a>
+                <a href="#education" class="nav-link">Education</a>
+                <a href="#skills" class="nav-link">Skills</a>
+                <a href="#projects" class="nav-link">Projects</a>
+                <a href="#certifications" class="nav-link">Certifications</a>
+                <a href="#achievements" class="nav-link">Achievements</a>
+                <a href="#clubs" class="nav-link">Clubs</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </div>
+            <div class="nav-toggle" id="nav-toggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <div class="hero-image" data-aos="zoom-in" data-aos-duration="1000">
+                <div class="image-glow"></div>
+                <img src="vaj_image.jpeg" alt="Barathvaj M" class="profile-img">
+                <div class="image-ring"></div>
+                <div class="image-ring ring-2"></div>
+            </div>
+            <div class="hero-text" data-aos="fade-up" data-aos-delay="300">
+                <p class="hero-greeting">Hello, I'm</p>
+                <h1 class="hero-name">
+                    <span class="name-text">BARATHVAJ M</span>
+                </h1>
+                <div class="typing-container">
+                    <span class="typing-text" id="typing-text"></span>
+                    <span class="cursor">|</span>
+                </div>
+                <p class="hero-description">
+                    Pre-final year B.Tech IT student passionate about technology and innovation
+                </p>
+                <div class="hero-buttons">
+                    <a href="#contact" class="btn btn-primary">
+                        <span>Get In Touch</span>
+                        <i class="fas fa-arrow-right"></i>
+                    </a>
+                    <a href="#projects" class="btn btn-secondary">
+                        <span>View Projects</span>
+                        <i class="fas fa-folder-open"></i>
+                    </a>
+                </div>
+                <div class="social-links">
+                    <a href="tel:9363051621" class="social-link" title="Phone">
+                        <i class="fas fa-phone"></i>
+                    </a>
+                    <a href="mailto:barathvaj2517@gmail.com" class="social-link" title="Email">
+                        <i class="fas fa-envelope"></i>
+                    </a>
+                    <a href="https://www.linkedin.com/in/vajbarath/" class="social-link" title="LinkedIn"
+                        target="_blank">
+                        <i class="fab fa-linkedin-in"></i>
+                    </a>
+                    <a href="https://github.com/BARATHVAJ-M" class="social-link" title="GitHub" target="_blank">
+                        <i class="fab fa-github"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <div class="mouse">
+                <div class="wheel"></div>
+            </div>
+            <span>Scroll Down</span>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section about">
+        <div class="container">
+            <h2 class="section-title" data-aos="fade-up">
+                <span class="title-icon"><i class="fas fa-user"></i></span>
+                About Me
+            </h2>
+            <div class="about-content">
+                <div class="about-text" data-aos="fade-right" data-aos-delay="200">
+                    <div class="profile-card glass-card">
+                        <div class="card-header">
+                            <i class="fas fa-quote-left quote-icon"></i>
+                        </div>
+                        <p class="about-description">
+                            I am a pre-final year <strong>B.Tech Information Technology</strong> student with a keen
+                            interest in technology and innovation. I have participated in <strong>Smart India
+                                Hackathon</strong> for two years and various technical events. I have volunteered in
+                            <strong>YUVA</strong> and served <strong>Rotaract Club</strong>, strengthening my leadership
+                            and teamwork skills. I have good technical knowledge and a quick ability to learn and adapt
+                            to new technologies.
+                        </p>
+                        <div class="about-highlights">
+                            <div class="highlight-item">
+                                <i class="fas fa-code"></i>
+                                <span>Tech Enthusiast</span>
+                            </div>
+                            <div class="highlight-item">
+                                <i class="fas fa-lightbulb"></i>
+                                <span>Problem Solver</span>
+                            </div>
+                            <div class="highlight-item">
+                                <i class="fas fa-users"></i>
+                                <span>Team Player</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-info" data-aos="fade-left" data-aos-delay="400">
+                    <div class="info-cards">
+                        <div class="info-card glass-card">
+                            <i class="fas fa-graduation-cap"></i>
+                            <h3>B.Tech IT</h3>
+                            <p>3rd Year Student</p>
+                        </div>
+                        <div class="info-card glass-card">
+                            <i class="fas fa-trophy"></i>
+                            <h3>Smart India</h3>
+                            <p>Hackathon Participant</p>
+                        </div>
+                        <div class="info-card glass-card">
+                            <i class="fas fa-briefcase"></i>
+                            <h3>IBM Intern</h3>
+                            <p>Naan Mudhalvan</p>
+                        </div>
+                        <div class="info-card glass-card">
+                            <i class="fas fa-palette"></i>
+                            <h3>Creative Head</h3>
+                            <p>Rotaract Club</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Education Section -->
+    <section id="education" class="section education">
+        <div class="container">
+            <h2 class="section-title" data-aos="fade-up">
+                <span class="title-icon"><i class="fas fa-graduation-cap"></i></span>
+                Education
+            </h2>
+            <div class="timeline">
+                <div class="timeline-item" data-aos="fade-up" data-aos-delay="200">
+                    <div class="timeline-dot">
+                        <i class="fas fa-university"></i>
+                    </div>
+                    <div class="timeline-content glass-card">
+                        <div class="timeline-header">
+                            <span class="timeline-date">2023 - 2027</span>
+                            <span class="timeline-badge">Current</span>
+                        </div>
+                        <h3 class="timeline-title">B.Tech Information Technology</h3>
+                        <h4 class="timeline-subtitle">Jeppiaar Engineering College</h4>
+                        <p class="timeline-description">
+                            Currently in 3rd year, focusing on web development, programming, and modern technologies.
+                            Active participant in technical events and hackathons.
+                        </p>
+                        <div class="timeline-tags">
+                            <span class="tag">Information Technology</span>
+                            <span class="tag">3rd Year</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="timeline-item" data-aos="fade-up" data-aos-delay="400">
+                    <div class="timeline-dot">
+                        <i class="fas fa-school"></i>
+                    </div>
+                    <div class="timeline-content glass-card">
+                        <div class="timeline-header">
+                            <span class="timeline-date">2023</span>
+                            <span class="timeline-badge completed">Completed</span>
+                        </div>
+                        <h3 class="timeline-title">Higher Secondary Education</h3>
+                        <h4 class="timeline-subtitle">Sri Sarada Vidyalaya Matric Higher Secondary School</h4>
+                        <p class="timeline-description">
+                            Completed 12th standard with excellent academic performance.
+                        </p>
+                        <div class="score-display">
+                            <div class="score-circle">
+                                <svg viewBox="0 0 100 100">
+                                    <circle class="score-bg" cx="50" cy="50" r="45"></circle>
+                                    <circle class="score-progress" cx="50" cy="50" r="45" data-score="82.3"></circle>
+                                </svg>
+                                <div class="score-text">
+                                    <span class="score-value">494</span>
+                                    <span class="score-total">/600</span>
+                                </div>
+                            </div>
+                            <span class="score-label">12th Mark</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="section skills">
+        <div class="container">
+            <h2 class="section-title" data-aos="fade-up">
+                <span class="title-icon"><i class="fas fa-cogs"></i></span>
+                Skills
+            </h2>
+            <div class="skills-container">
+                <!-- Soft Skills -->
+                <div class="skills-category" data-aos="fade-right" data-aos-delay="200">
+                    <h3 class="category-title">
+                        <i class="fas fa-heart"></i>
+                        Soft Skills
+                    </h3>
+                    <div class="soft-skills-grid">
+                        <div class="soft-skill-card glass-card">
+                            <div class="skill-icon-wrap">
+                                <i class="fas fa-users"></i>
+                            </div>
+                            <span>Teamwork</span>
+                        </div>
+                        <div class="soft-skill-card glass-card">
+                            <div class="skill-icon-wrap">
+                                <i class="fas fa-clock"></i>
+                            </div>
+                            <span>Time Management</span>
+                        </div>
+                        <div class="soft-skill-card glass-card">
+                            <div class="skill-icon-wrap">
+                                <i class="fas fa-crown"></i>
+                            </div>
+                            <span>Leadership</span>
+                        </div>
+                        <div class="soft-skill-card glass-card">
+                            <div class="skill-icon-wrap">
+                                <i class="fas fa-briefcase"></i>
+                            </div>
+                            <span>Work Ethic</span>
+                        </div>
+                        <div class="soft-skill-card glass-card">
+                            <div class="skill-icon-wrap">
+                                <i class="fas fa-puzzle-piece"></i>
+                            </div>
+                            <span>Problem Solving</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- Tech Skills -->
+                <div class="skills-category" data-aos="fade-left" data-aos-delay="400">
+                    <h3 class="category-title">
+                        <i class="fas fa-laptop-code"></i>
+                        Tech Skills
+                    </h3>
+                    <div class="tech-skills-list">
+                        <div class="tech-skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name"><i class="fab fa-python"></i> Python</span>
+                                <span class="skill-percent">85%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-progress="85"></div>
+                            </div>
+                        </div>
+                        <div class="tech-skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name"><i class="fab fa-java"></i> Java</span>
+                                <span class="skill-percent">80%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-progress="80"></div>
+                            </div>
+                        </div>
+                        <div class="tech-skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name"><i class="fas fa-code"></i> Web Development</span>
+                                <span class="skill-percent">90%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-progress="90"></div>
+                            </div>
+                        </div>
+                        <div class="tech-skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name"><i class="fas fa-database"></i> MongoDB</span>
+                                <span class="skill-percent">75%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-progress="75"></div>
+                            </div>
+                        </div>
+                        <div class="tech-skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name"><i class="fas fa-paint-brush"></i> Poster Design</span>
+                                <span class="skill-percent">88%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-progress="88"></div>
+                            </div>
+                        </div>
+                        <div class="tech-skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name"><i class="fas fa-video"></i> Video Editing</span>
+                                <span class="skill-percent">70%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-progress="70"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section projects">
+        <div class="container">
+            <h2 class="section-title" data-aos="fade-up">
+                <span class="title-icon"><i class="fas fa-project-diagram"></i></span>
+                Projects
+            </h2>
+            <div class="projects-grid">
+                <div class="project-card glass-card" data-aos="zoom-in" data-aos-delay="100">
+                    <div class="project-icon">
+                        <i class="fas fa-shopping-cart"></i>
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">E-commerce Website for Farmers</h3>
+                        <p class="project-description">A platform connecting farmers directly to consumers, eliminating
+                            middlemen and ensuring fair prices for agricultural products.</p>
+                        <div class="project-tags">
+                            <span class="tag">Web Development</span>
+                            <span class="tag">E-commerce</span>
+                        </div>
+                    </div>
+                    <div class="project-overlay">
+                        <span class="view-project"><i class="fas fa-external-link-alt"></i></span>
+                    </div>
+                </div>
+
+                <div class="project-card glass-card" data-aos="zoom-in" data-aos-delay="200">
+                    <div class="project-icon">
+                        <i class="fas fa-bus"></i>
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">Live Tracking for Government Bus</h3>
+                        <p class="project-description">Real-time bus tracking system enabling passengers to track
+                            government buses and plan their journeys efficiently.</p>
+                        <div class="project-tags">
+                            <span class="tag">GPS Tracking</span>
+                            <span class="tag">IoT</span>
+                        </div>
+                    </div>
+                    <div class="project-overlay">
+                        <span class="view-project"><i class="fas fa-external-link-alt"></i></span>
+                    </div>
+                </div>
+
+                <div class="project-card glass-card" data-aos="zoom-in" data-aos-delay="300">
+                    <div class="project-icon">
+                        <i class="fas fa-trash-alt"></i>
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">IoT Smart Dustbin</h3>
+                        <p class="project-description">Smart waste management solution using IoT sensors to monitor fill
+                            levels and optimize waste collection routes.</p>
+                        <div class="project-tags">
+                            <span class="tag">IoT</span>
+                            <span class="tag">Hardware</span>
+                        </div>
+                    </div>
+                    <div class="project-overlay">
+                        <span class="view-project"><i class="fas fa-external-link-alt"></i></span>
+                    </div>
+                </div>
+
+                <div class="project-card glass-card" data-aos="zoom-in" data-aos-delay="400">
+                    <div class="project-icon">
+                        <i class="fas fa-plane"></i>
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">AI Trip Package Booking Website</h3>
+                        <p class="project-description">Intelligent travel booking platform with OTP verification and
+                            email updates for seamless trip planning experience.</p>
+                        <div class="project-tags">
+                            <span class="tag">AI</span>
+                            <span class="tag">Full Stack</span>
+                        </div>
+                    </div>
+                    <a href="https://github.com/BARATHVAJ-M/TripperAI" target="_blank" class="project-overlay">
+                        <span class="view-project"><i class="fas fa-external-link-alt"></i></span>
+                    </a>
+                </div>
+
+                <div class="project-card glass-card" data-aos="zoom-in" data-aos-delay="500">
+                    <div class="project-icon">
+                        <i class="fas fa-tasks"></i>
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">Project Management App</h3>
+                        <p class="project-description">Comprehensive project management application developed during
+                            internship for tracking tasks, deadlines, and team collaboration.</p>
+                        <div class="project-tags">
+                            <span class="tag">Internship</span>
+                            <span class="tag">Management</span>
+                        </div>
+                    </div>
+                    <div class="project-overlay">
+                        <span class="view-project"><i class="fas fa-external-link-alt"></i></span>
+                    </div>
+                </div>
+
+                <div class="project-card glass-card" data-aos="zoom-in" data-aos-delay="600">
+                    <div class="project-icon">
+                        <i class="fas fa-briefcase"></i>
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">Daily Job Posting & Worker Application</h3>
+                        <p class="project-description">Platform connecting daily wage workers with employers,
+                            streamlining the job search and hiring process.</p>
+                        <div class="project-tags">
+                            <span class="tag">Web App</span>
+                            <span class="tag">Employment</span>
+                        </div>
+                    </div>
+                    <a href="https://github.com/BARATHVAJ-M/hirelink_platform-" target="_blank" class="project-overlay">
+                        <span class="view-project"><i class="fas fa-external-link-alt"></i></span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Certifications Section -->
+    <section id="certifications" class="section certifications">
+        <div class="container">
+            <h2 class="section-title" data-aos="fade-up">
+                <span class="title-icon"><i class="fas fa-certificate"></i></span>
+                Certifications & Courses
+            </h2>
+            <div class="cert-grid">
+                <a href="https://www.linkedin.com/posts/vajbarath_certificate-of-tcs-ion-career-edge-young-activity-7411294823028125696-wLGX?utm_source=share&utm_medium=member_desktop&rcm=ACoAAFKGV8kBZo1c7PBLexSJWKqBS1lQX58ahSg"
+                    target="_blank" class="cert-card glass-card" data-aos="flip-left" data-aos-delay="100">
+                    <div class="cert-badge">
+                        <i class="fas fa-award"></i>
+                    </div>
+                    <div class="cert-content">
+                        <h3 class="cert-title">Career Edge - Young Professional</h3>
+                        <p class="cert-issuer">TCS iON</p>
+                        <div class="cert-ribbon"></div>
+                    </div>
+                </a>
+
+                <a href="https://www.linkedin.com/in/vajbarath/details/certifications/1762584944579/single-media-viewer/?profileId=ACoAAFN0x6UBWdqr0bXqSvJxA61DtPdSQo_we8I"
+                    target="_blank" class="cert-card glass-card" data-aos="flip-left" data-aos-delay="200">
+                    <div class="cert-badge">
+                        <i class="fas fa-database"></i>
+                    </div>
+                    <div class="cert-content">
+                        <h3 class="cert-title">Scala Programming & Big Data 301</h3>
+                        <p class="cert-issuer">Infosys | Springboard</p>
+                        <div class="cert-ribbon"></div>
+                    </div>
+                </a>
+
+                <a href="https://www.linkedin.com/posts/vajbarath_deloitte-job-simulation-complete-activity-7411296206297165824-Gne9?utm_source=share&utm_medium=member_desktop&rcm=ACoAAFKGV8kBZo1c7PBLexSJWKqBS1lQX58ahSg"
+                    target="_blank" class="cert-card glass-card" data-aos="flip-left" data-aos-delay="300">
+                    <div class="cert-badge">
+                        <i class="fas fa-laptop"></i>
+                    </div>
+                    <div class="cert-content">
+                        <h3 class="cert-title">Technology Job Simulation</h3>
+                        <p class="cert-issuer">Deloitte</p>
+                        <div class="cert-ribbon"></div>
+                    </div>
+                </a>
+
+                <div class="cert-card glass-card" data-aos="flip-left" data-aos-delay="400">
+                    <div class="cert-badge">
+                        <i class="fas fa-code"></i>
+                    </div>
+                    <div class="cert-content">
+                        <h3 class="cert-title">Web Development</h3>
+                        <p class="cert-issuer">Codeblind Technology</p>
+                        <div class="cert-ribbon"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Achievements Section -->
+    <section id="achievements" class="section achievements">
+        <div class="container">
+            <h2 class="section-title" data-aos="fade-up">
+                <span class="title-icon"><i class="fas fa-trophy"></i></span>
+                Achievements & Hackathons
+            </h2>
+            <div class="achievements-container">
+                <div class="achievement-card glass-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="achievement-icon winner">
+                        <i class="fas fa-medal"></i>
+                    </div>
+                    <div class="achievement-content">
+                        <h3>Poster Design Competition Winner</h3>
+                        <p>Winner of Poster Design Competition; participated in multiple poster design events showcasing
+                            creative skills.</p>
+                    </div>
+                </div>
+
+                <a href="https://www.linkedin.com/posts/vajbarath_im-happy-to-share-this-smart-india-hackathon-activity-7341442095309590528-3kDz?utm_source=share&utm_medium=member_desktop&rcm=ACoAAFKGV8kBZo1c7PBLexSJWKqBS1lQX58ahSg"
+                    target="_blank" class="achievement-card glass-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="achievement-icon hackathon">
+                        <i class="fas fa-code-branch"></i>
+                    </div>
+                    <div class="achievement-content">
+                        <h3>Smart India Hackathon 2024 & 2025</h3>
+                        <p>Participated with innovative projects - Farmer Direct Platform & Live Bus Tracking system.
+                        </p>
+                    </div>
+                </a>
+
+                <div class="achievement-card glass-card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="achievement-icon coding">
+                        <i class="fas fa-terminal"></i>
+                    </div>
+                    <div class="achievement-content">
+                        <h3>Code Hunt & Reverse Coding</h3>
+                        <p>Participated in Code Hunt and Reverse Coding at inter-college symposiums.</p>
+                    </div>
+                </div>
+
+                <div class="achievement-card glass-card" data-aos="fade-up" data-aos-delay="400">
+                    <div class="achievement-icon coordinator">
+                        <i class="fas fa-users-cog"></i>
+                    </div>
+                    <div class="achievement-content">
+                        <h3>Event Coordinator - Revoltz 3.0</h3>
+                        <p>Led poster design activities for the technical fest Revoltz 3.0.</p>
+                    </div>
+                </div>
+
+                <div class="achievement-card glass-card" data-aos="fade-up" data-aos-delay="500">
+                    <div class="achievement-icon creative">
+                        <i class="fas fa-paint-brush"></i>
+                    </div>
+                    <div class="achievement-content">
+                        <h3>Associate Creative Head</h3>
+                        <p>Rotaract Club | Poster creative member, YUVA club - handled creative posters for events.</p>
+                    </div>
+                </div>
+
+                <div class="achievement-card glass-card" data-aos="fade-up" data-aos-delay="600">
+                    <div class="achievement-icon internship">
+                        <i class="fab fa-ibm"></i>
+                    </div>
+                    <div class="achievement-content">
+                        <h3>IBM Naan Mudhalvan Intern</h3>
+                        <p>Currently interning in application development - dashboard & bug module.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Club Activities Section -->
+    <section id="clubs" class="section clubs">
+        <div class="container">
+            <h2 class="section-title" data-aos="fade-up">
+                <span class="title-icon"><i class="fas fa-users"></i></span>
+                Club Activities
+            </h2>
+            <div class="clubs-grid">
+                <div class="club-card glass-card" data-aos="zoom-in-up" data-aos-delay="100">
+                    <div class="club-logo">
+                        <i class="fas fa-hand-holding-heart"></i>
+                    </div>
+                    <div class="club-info">
+                        <h3 class="club-name">YUVA CLUB</h3>
+                        <span class="club-role">Member</span>
+                    </div>
+                    <div class="club-activities">
+                        <p>Contributing to youth development and community service initiatives.</p>
+                    </div>
+                    <div class="club-wave"></div>
+                </div>
+
+                <div class="club-card glass-card" data-aos="zoom-in-up" data-aos-delay="200">
+                    <div class="club-logo">
+                        <i class="fas fa-infinity"></i>
+                    </div>
+                    <div class="club-info">
+                        <h3 class="club-name">INFINIX CLUB</h3>
+                        <span class="club-role">Member</span>
+                    </div>
+                    <div class="club-activities">
+                        <p>Exploring technology and innovation through collaborative projects.</p>
+                    </div>
+                    <div class="club-wave"></div>
+                </div>
+
+                <div class="club-card glass-card featured" data-aos="zoom-in-up" data-aos-delay="300">
+                    <div class="club-badge">
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <div class="club-logo">
+                        <i class="fas fa-rotate"></i>
+                    </div>
+                    <div class="club-info">
+                        <h3 class="club-name">ROTARACT CLUB</h3>
+                        <span class="club-role">Associate Creative Head</span>
+                    </div>
+                    <div class="club-activities">
+                        <p>Leading creative design initiatives and managing visual content for club events and
+                            campaigns.</p>
+                    </div>
+                    <div class="club-wave"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section contact">
+        <div class="container">
+            <h2 class="section-title" data-aos="fade-up">
+                <span class="title-icon"><i class="fas fa-envelope"></i></span>
+                Get In Touch
+            </h2>
+            <div class="contact-container">
+                <div class="contact-info" data-aos="fade-right" data-aos-delay="200">
+                    <div class="contact-card glass-card">
+                        <div class="contact-icon">
+                            <i class="fas fa-phone-alt"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h3>Phone</h3>
+                            <a href="tel:9363051621">+91 9363051621</a>
+                        </div>
+                    </div>
+                    <div class="contact-card glass-card">
+                        <div class="contact-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h3>Email</h3>
+                            <a href="mailto:barathvaj2517@gmail.com">barathvaj2517@gmail.com</a>
+                        </div>
+                    </div>
+                    <div class="contact-card glass-card">
+                        <div class="contact-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h3>Address</h3>
+                            <p>2/160 Sivan Kovil Street,<br>Thirunavalur - 607 204</p>
+                        </div>
+                    </div>
+                    <div class="contact-card glass-card">
+                        <div class="contact-icon">
+                            <i class="fab fa-linkedin-in"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h3>LinkedIn</h3>
+                            <a href="https://www.linkedin.com/in/vajbarath/" target="_blank">Connect with me</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-form-wrapper" data-aos="fade-left" data-aos-delay="400">
+                    <form class="contact-form glass-card" id="contact-form">
+                        <h3 class="form-title">Send a Message</h3>
+                        <div class="form-group">
+                            <input type="text" id="name" name="name" required>
+                            <label for="name">Your Name</label>
+                            <span class="input-highlight"></span>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" id="email" name="email" required>
+                            <label for="email">Your Email</label>
+                            <span class="input-highlight"></span>
+                        </div>
+                        <div class="form-group">
+                            <textarea id="message" name="message" rows="4" required></textarea>
+                            <label for="message">Your Message</label>
+                            <span class="input-highlight"></span>
+                        </div>
+                        <button type="submit" class="btn btn-primary submit-btn">
+                            <span>Send Message</span>
+                            <i class="fas fa-paper-plane"></i>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <span class="logo-text">BM</span>
+                    <p>Barathvaj M</p>
+                </div>
+                <div class="footer-links">
+                    <a href="#home">Home</a>
+                    <a href="#about">About</a>
+                    <a href="#projects">Projects</a>
+                    <a href="#contact">Contact</a>
+                </div>
+                <div class="footer-social">
+                    <a href="tel:9363051621" class="social-link"><i class="fas fa-phone"></i></a>
+                    <a href="mailto:barathvaj2517@gmail.com" class="social-link"><i class="fas fa-envelope"></i></a>
+                    <a href="https://www.linkedin.com/in/vajbarath/" target="_blank" class="social-link"><i
+                            class="fab fa-linkedin-in"></i></a>
+                    <a href="https://github.com/BARATHVAJ-M" target="_blank" class="social-link"><i
+                            class="fab fa-github"></i></a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Barathvaj M. All rights reserved.</p>
+                <p class="made-with">Made with <i class="fas fa-heart"></i> in India</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <a href="#home" class="back-to-top" id="backToTop">
+        <i class="fas fa-chevron-up"></i>
+    </a>
+
+    <!-- AOS Animation Library -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
